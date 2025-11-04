@@ -4,7 +4,7 @@ The map updated to game version 1.6 (2025-09-23). Added Night Vision Goggles, Fi
 
 * Web: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
-* Tilesets wiki: https://github.com/joric/stalker2_tileset/wiki/
+* Report issues here: https://github.com/joric/stalker/issues
 
 ## Usage
 
