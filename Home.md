@@ -4,7 +4,7 @@ The map has been updated to game version 1.6 (2025-09-23). Added Night Vision Go
 * Source code: https://github.com/joric/stalker/
 * Report issues here: https://github.com/joric/stalker/issues
 
-**New!** There is a good Stalker 2 map at https://map.stalker.wiki (I am not involved, I don't have time for the community work).
+**New!** There is a good Stalker 2 interactive map at https://map.stalker.wiki (I am not involved, I don't do community work).
 
 ## Usage
 
