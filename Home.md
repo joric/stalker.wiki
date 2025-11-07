@@ -1,4 +1,4 @@
-The map was updated to game version 1.6 (2025-09-23). Added Night Vision Goggles, Fireball Anomaly, etc.
+The map has been updated to game version 1.6 (2025-09-23). Added Night Vision Goggles, Fireball Anomaly, etc.
 
 * Web: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
