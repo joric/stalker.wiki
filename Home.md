@@ -38,7 +38,7 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 
 The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the .cfg dump in text format here, it's a dump from the 700Gb SDK ZoneKit:
 
-* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to the corresponding export directory)
 
 ## Tileset
 
