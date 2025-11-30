@@ -47,6 +47,8 @@ The PDA map is in `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/
 * Tileset scripts: https://github.com/joric/stalker2_tileset/tree/main/scripts
 * Tileset wiki: https://github.com/joric/stalker2_tileset/wiki
 
+You don't need to export it, just know it's in a separate repository that's used as a file server.
+
 ### Tileset Extras
 
 There are community maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github.com/joric/stalker2_tileset/wiki#extras
