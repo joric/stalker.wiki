@@ -30,7 +30,7 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 ## Development
 
 * Download [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki), add exe to system path.
-* Put mapping file to game directory [.usmap file](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116) (I also recommend dumping new mappings using [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)).
+* Put mapping file ([Stalker2.usmap](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116)) to game directory (you also can dump mapping using [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)).
 * Run `export_assets.cmd` to export base map (to re-run it later if `build_markers.py` generates missing_files.txt`)
 * Run `build_markers.py` to build markers (delete `cache.json` if exists), `build_sprites.py` to build sprites.
 * Run `copy_lang.cmd` to export languages
