@@ -29,20 +29,16 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 
 ## Development
 
-* Download [FModel](https://fmodel.app/), add undetected game, UE5_1 (you have to set the engine to 5.1, later versions are incompatible).
-* Add AES key (Directory - AES): `0x33A604DF49A07FFD4A4C919962161F5C35A134D37EFA98DB37A34F6450D7D386`
-* Add mapping (Settings - General - Local Mapping File): [.usmap file](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116) (I recommend dumping new mappings using [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)).
-* Select all packages (pack, utoc, etc), press "Load". The game directory tree appears in "Folders", use mouse context menu.
-* Export `Stalker2/Content/GameLite/GameData` (and `GameLite/DLCGameData`) as raw data/uasset
-* Export `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures` as textures
-* Export `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap` as json (takes 2 hours and ~70Gb of space)
+* Download [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki), add exe to system path.
+* Put mapping file to game directory [.usmap file](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116) (I also recommend dumping new mappings using [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)).
+* Run `export_assets.cmd` to export base map (to re-run it later if `build_markers.py` generates missing_files.txt`)
 * Run `build_markers.py` to build markers (delete `cache.json` if exists), `build_sprites.py` to build sprites.
+* Run `copy_lang.cmd` to export languages
+* Run `copy_images.cmd` to copy images.
 
 The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the .cfg dump in text format here, it's a dump from the 700Gb SDK ZoneKit:
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653
-
-You can save some space on export using [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki), see [scripts](https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd) (`missing_files.txt` is generated automatically).
 
 ## Tileset
 
