@@ -33,8 +33,7 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 * Put mapping file ([Stalker2.usmap](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116)) to the game root directory (you also can dump mapping using [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)).
 * Run `export_assets.cmd` to export base map (re-run it later when `build_markers.py` generates `missing_files.txt`)
 * Run `build_markers.py` to build markers (delete `cache.json` if exists), run `build_sprites.py` to build sprites.
-* Run `copy_lang.cmd` to export languages
-* Run `copy_images.cmd` to copy images.
+* Run `copy_lang.cmd` to export languages, `copy_images.cmd` to copy images.
 
 The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the .cfg dump in text format here, it's a dump from the 700Gb SDK ZoneKit:
 
