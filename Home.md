@@ -1,4 +1,4 @@
-The map has been updated to game version 1.7 (2025-11-17).
+The map has been updated to game version 1.8.1 (2026-01-15).
 
 **New!** There is a good alternative Stalker 2 map at https://map.stalker.wiki (I am not involved, I don't do community work).
 
