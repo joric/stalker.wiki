@@ -1,6 +1,6 @@
 The map has been updated to game version 1.8.1 (2026-01-15).
 
-**New!** There is a good alternative Stalker 2 map at https://map.stalker.wiki (I am not involved, I don't do community work).
+**New!** There is a good alternative Stalker 2 map (I am not involved, I don't do community work): https://map.stalker.wiki
 
 * Web: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
