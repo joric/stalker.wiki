@@ -29,7 +29,7 @@ The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK 
 
 ## Cheats
 
-Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console ([UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) stopped working since 1.5, 30 Nov 2024 version crashes in 1.5+). 
+Map helps to cheat. Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console ([UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) stopped working since 1.5, Nov 2024 version crashes). 
 
 * Use `XSetFactionGodMode Player true` or `UETools_God` for god mode (`XSetGodMode true` does not work).
 * Use `XSetNoClipGSC` for noclip, e.g. `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
