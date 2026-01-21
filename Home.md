@@ -15,18 +15,6 @@ The map has been updated to game version 1.8.1 (2026-01-15).
 * Use chain icon to copy map address to clipboard to share backlinks.
 * You can also backlink with a search term, e.g. http://joric.github.io/stalker/#kora-1911
 
-## Cheats
-
-Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console ([UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) stopped working since 1.5, 30 Nov 2024 version crashes in 1.5+). 
-
-* Use `XSetFactionGodMode Player true` or `UETools_God` for god mode (`XSetGodMode true` does not work).
-* Use `XSetNoClipGSC` for noclip, e.g. `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
-* Use `XTeleportTo <x> <y> <z>` to jump to location, e.g. `XTeleportTo 446880 654920 -2150` (Rookie Village).
-* Use `XStartQuestNodeBySID` to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
-* Use `XStartQuest` to start quests (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
-
-More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
-
 ## Development
 
 * Download latest [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) from the releases section, add exe to system path.
@@ -38,6 +26,18 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the .cfg dump in text format here, it's a dump from the 700Gb SDK ZoneKit:
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to the corresponding export directory)
+
+## Cheats
+
+Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console ([UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) stopped working since 1.5, 30 Nov 2024 version crashes in 1.5+). 
+
+* Use `XSetFactionGodMode Player true` or `UETools_God` for god mode (`XSetGodMode true` does not work).
+* Use `XSetNoClipGSC` for noclip, e.g. `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
+* Use `XTeleportTo <x> <y> <z>` to jump to location, e.g. `XTeleportTo 446880 654920 -2150` (Rookie Village).
+* Use `XStartQuestNodeBySID` to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
+* Use `XStartQuest` to start quests (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
+
+More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
 ## Tileset
 
