@@ -1,6 +1,6 @@
 The map has been updated to game version 1.8.1 (2026-01-15).
 
-**New!** There is a good alternative map (I am not involved, I don't do community work): https://map.stalker.wiki
+**New!** There is a good effort community map here (I am not involved, I don't do community work): https://map.stalker.wiki
 
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
