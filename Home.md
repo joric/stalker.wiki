@@ -48,7 +48,7 @@ You don't need to re-export it (it's rarely updated), just know it's in a separa
 
 ### Tileset Extras
 
-There are community maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github.com/joric/stalker2_tileset/wiki#extras
+There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 ## Localization
 
