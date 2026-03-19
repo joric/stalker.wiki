@@ -342,11 +342,12 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 ## Community Maps
 
-There's a petition to bring back Korogod: https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
+There's a petition to bring back Korogod:
 
+* https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
 * https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
 
-**New!** There is a high-effort community map here (I am not involved, I don't do community work)
+**New!** There is a high-effort community map here (I am not involved, I don't do community work):
 
 *  https://map.stalker.wiki
 
