@@ -1,7 +1,5 @@
 The map has been updated to game version 1.8.1 (2026-01-15).
 
-**New!** There is a high-effort community map here (I am not involved, I don't do community work): https://map.stalker.wiki
-
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
 * Issue tracker: https://github.com/joric/stalker/issues
@@ -347,6 +345,10 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 There's a petition to bring back Korogod: https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
 
 * https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
+
+**New!** There is a high-effort community map here (I am not involved, I don't do community work)
+
+*  https://map.stalker.wiki
 
 ## Zonekit
 
