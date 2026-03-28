@@ -60,7 +60,7 @@ You will need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalk
 
 See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset`, it's a texture that marks regions. Every region is different color. It's not very fixed function pipeline friendly because it needs pixel access. The exported 2048x2048 png file is just 20 kb though.
 
-The regions texture was autotraced to SVG (https://joric.github.io/stalker/scripts/T_Regions_Map.svg), scaled into 8192x8192, edited to match `T_GLOBAL_MAP_BASE.uasset` and exported to geojson with [svg2geojson](https://github.com/Phrogz/svg2geojson). It's virtually impossible to edit SVG's in map's native 65536x65536 resolution, so you'd have to scale it up on the client to match the markers.
+The regions texture was autotraced to SVG with [https://www.autotracer.org/](https://www.autotracer.org/) (https://joric.github.io/stalker/scripts/T_Regions_Map.svg), scaled into 8192x8192, edited to match `T_GLOBAL_MAP_BASE.uasset` and exported to geojson with [svg2geojson](https://github.com/Phrogz/svg2geojson). It's virtually impossible to edit SVG's in map's native 65536x65536 resolution, so you'd have to scale it up on the client to match the markers.
 
 * Regions script: https://github.com/joric/stalker/blob/main/scripts/convert_svg.cmd
 
