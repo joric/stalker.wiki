@@ -64,7 +64,7 @@ The regions texture was autotraced to SVG with [autotracer.org](https://www.auto
 
 * Regions script: https://github.com/joric/stalker/blob/main/scripts/convert_svg.cmd
 
-There is a better way to do that, you could feed that texture to `rasterio.features.shapes` to make a GeoJSON and then optimize it into a TopoJSON with `geo2topo` and `toposimplify -p 10` (use -p 2..100 to adjust level of details). Then you can edit and clean it up on [mapshaper.org](https://mapshaper.org/). This way geometry uses a list of arc segments and doesn't duplicate polygon sides.
+There is a better way to do that, you could feed that texture to `rasterio.features.shapes` to make a GeoJSON and then optimize it into a TopoJSON with `geo2topo` and `toposimplify -p 10` (use -p 2..100 to adjust level of details). Then you can edit and clean it up on [mapshaper.org](https://mapshaper.org/). This way polygons use a list of arc segments and don't duplicate geometry.
 
 ## Markers
 
