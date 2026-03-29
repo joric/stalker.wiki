@@ -64,6 +64,8 @@ The regions texture was autotraced to SVG with [autotracer.org](https://www.auto
 
 * Regions script: https://github.com/joric/stalker/blob/main/scripts/convert_svg.cmd
 
+There is a better way to do that, you could feed that texture to `rasterio.features.shapes` to make a GeoJSON and then optimize it into a TopoJSON with `geo2topo` and `toposimplify -p 10` (use -p 2..100 to adjust level of details). This way geometry wont repeat on polygon edges but use a list of arc segments. Then you can edit and clean it up on [mapshaper.org](https://mapshaper.org/).
+
 ## Markers
 
 Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. Most of the marker data is in the .cfg files that are in the `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` folder.
