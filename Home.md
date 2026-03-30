@@ -64,7 +64,7 @@ The regions texture was autotraced to SVG with [autotracer.org](https://www.auto
 
 * Regions script: https://github.com/joric/stalker/blob/main/scripts/convert_svg.cmd
 
-There is a better way to do that, you could feed that texture to `rasterio.features.shapes` to make a GeoJSON and then optimize it in [mapshaper.org](https://mapshaper.org/). In TopoJSON polygons use a list of arc segments and there is no duplicated geometry. You can remove line intersections by running `-clean` in the mapshaper console. You can export both TopoJSON and GeoJSON (the latter is easier to render). Example script: [make_regions.py](https://gist.github.com/joric/f375c9642268cffca4e7b7160d309dec).
+There is a better way to do that, you could feed that texture to `rasterio.features.shapes` to make a GeoJSON and then optimize it in [mapshaper.org](https://mapshaper.org/). In TopoJSON polygons use a list of arc segments and there is no duplicated geometry. You can remove line intersections by running `-clean` in the mapshaper console. You can export both TopoJSON and GeoJSON (the latter is easier to render). Example script: [make_regions.py](https://gist.github.com/joric/f375c9642268cffca4e7b7160d309dec). To avoid re-labeling you can just use hit test known markers.
 
 ## Markers
 
