@@ -405,6 +405,6 @@ There's a petition to bring back Korogod, with an example map and art:
 * https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
 * https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
 
-There is a high-effort community map (I am not involved, I don't do community work):
+There is also a high-effort community map (I am not involved, I don't do community work):
 
 *  https://map.stalker.wiki
