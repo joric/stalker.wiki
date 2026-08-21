@@ -2,6 +2,8 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 The map has been updated to game version 1.8.1 (2026-01-15).
 
+* Reddit: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
+
 Stalker 2 2.0 map update is currently in progress. The game engine was updated to UE 5.5 and it's not possible to use ZenTools for now to extract T_WorldMap_UDIM. The file seems smaller, it's only 200 megs. It looks like the latest FModel is able to export the texture. There's also a DLC UDIM in resources. Looking into it. CFG files are not yet available at Nexus at the moment (scanning pending). Added the new map here https://joric.github.io/stalker2_tileset/ it's T_DLCWorldMap_UDIM, it's really low res. Looks like pixel budget went down.
 
 
