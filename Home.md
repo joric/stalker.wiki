@@ -2,7 +2,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 The map has been updated to game version 1.8.1 (2026-01-15).
 
-#### Stalker 2.0 update
+#### Stalker 2 2.0 update
 
 It's currently in progress. It's not possible to use ZenTools for now to extract `T_WorldMap_UDIM`. The file seems smaller, it's only 200 megs. It looks like the latest FModel is able to export the texture. There's also a DLC UDIM in resources. Looking into it. CFG files are not yet available at Nexus at the moment (scanning pending).
 
