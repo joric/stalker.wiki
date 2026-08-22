@@ -1,6 +1,6 @@
 Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis.
 
-The map has been updated to game version 2.0 (2026-08-20). Select `T_WorldMap_UDIM` in the bottom left corner for old map.
+The map has been updated to game version 2.0 (2026-08-20). Select `T_WorldMap_UDIM` (bottom left corner) for the old map.
 
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
