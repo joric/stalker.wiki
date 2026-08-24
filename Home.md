@@ -68,7 +68,7 @@ convertCfgBinToJson(inputFile, outputFile);
 
 </details>
 
-Binary file parser PR written by @thexii, author of: https://github.com/thexii/stalker-map / https://stalker-map.online/en/map/hoc
+Binary file parser PR written by @thexii: https://github.com/thexii/stalker-map / https://stalker-map.online/en/map/hoc
 
 ## Cheats
 
