@@ -39,7 +39,7 @@ There are issues with new DLC now because cfg.bin files cannot be read. This pro
 
 * https://github.com/sdwvit/S2CfgToJSON
 
-Clone repo, run npm install, npx tsc, then:
+It only saves JSON files though. Working on it. Clone repo, run npm install, npx tsc, then:
 
 <details>
 <summary>export.mjs</summary>
@@ -67,8 +67,6 @@ convertCfgBinToJson(inputFile, outputFile);
 ```
 
 </details>
-
-It only saves JSON files though. Working on it.
 
 Binary file parser PR appears to be written by @thexii, he also makes a map: https://github.com/thexii/stalker-map
 
