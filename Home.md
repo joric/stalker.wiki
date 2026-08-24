@@ -408,7 +408,8 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 
 ## Update History
 
-There are multiple issues with the 2.0.2 update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 with available text cfg from 2.0.2. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. There are 62902 markers in this version.
+* 2026-08-24 Updated to 2.0.2 (21 Aug 2026), 62902 markers in this version
+* 2026-08-23 Updated to 2.0 (20 Aug 2026). There are multiple issues with the 2.0 update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 with available text cfg from 2.0. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. There are 62902 markers in this version.
 
 For SSP-100M (deluxe edition) look for `HeavyAnomaly_SIRCA_Armor` looks like it's completely scripted.
 
