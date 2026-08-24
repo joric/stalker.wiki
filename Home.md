@@ -2,7 +2,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 * **New!** There is a high-effort community map (I am not involved, I don't do community work): https://map.stalker.wiki
 
-The map has been updated to game version 2.0.2 (21 Aug 2026).
+The map has been updated to game version 2.0.2 (23 Aug 2026).
 
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
@@ -418,7 +418,8 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 
 ## Update History
 
-* 2026-08-24 Updated to 2.0.2 (21 Aug 2026), 62902 markers. DLC data from 1.5.3 with a couple of cfg files from 2.0.2
+* 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data from cfg2bin converter.
+* 2026-08-21 Updated to 2.0.1 (21 Aug 2026), 62902 markers.
 * 2026-08-23 Updated to 2.0 (20 Aug 2026). No DLC data.
 * 2026-01-15 Updated to 1.8.1.
 
