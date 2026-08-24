@@ -4,7 +4,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 The map has been updated to game version 2.0.2 (2026-08-23). DLC data is from 1.5.3, newer bin files are proprietary.
 
-There are multiple issues with the 2.0 update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 with available text cfg from 2.0. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. For SSP-100M (deluxe edition) look for `HeavyAnomaly_SIRCA_Armor` looks like it's completely scripted.
+There are multiple issues with the 2.0 update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 with available text cfg from 2.0. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset.
 
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
@@ -113,6 +113,8 @@ They are exported from CFG files (created by a proprietary GSC plugin). It'a pre
 
 * `Exports/Stalker2/Content/GameLite/GameData`
 * `Exports/Stalker2/Content/GameLite/DLCGameData`
+
+For SSP-100M (deluxe edition) look for `HeavyAnomaly_SIRCA_Armor` looks like it's completely scripted and also needs "seek and you shall find quest" (journalist stashes).
 
 #### NPCs
 
