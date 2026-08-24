@@ -400,20 +400,6 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker
 * https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
 
-### Reddit
-
-* https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
-* https://www.reddit.com/r/stalker/comments/1ihnm0l/full_map_and_i_mean_full/
-
-### Tools
-
-* https://github.com/sdwvit/S2CfgToJSON Stalker 2 CFG to JSON Converter
-
-### Petitions
-
-* https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
-* https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
-
 ## Update History
 
 * 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data from bin2cfg converter.
