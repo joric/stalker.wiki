@@ -2,7 +2,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 * **New!** There is a high-effort community map (I am not involved, I don't do community work): https://map.stalker.wiki
 
-The map has been updated to game version 2.0.2 (2026-08-23).
+The map has been updated to game version 2.0.2 (23 Aug 2026).
 
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
