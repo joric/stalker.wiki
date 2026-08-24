@@ -1,7 +1,5 @@
 Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis.
 
-* There is a new high-effort community map (I am not involved, I don't do community work): https://map.stalker.wiki
-
 The map has been updated to game version 2.0.2 (23 Aug 2026).
 
 * Live map: https://joric.github.io/stalker/
@@ -388,10 +386,10 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 ### Community maps
 
 * https://mapgenie.io/stalker-2-heart-of-chornobyl/maps/the-zone/
-* https://stalker-map.online/map/hoc
+* https://stalker-map.online/map/hoc (source code https://stalker-map.online/en/map/hoc)
 * https://gamevlg.com/stalker-2/maps
 * https://www.gamerguides.com/stalker-2-heart-of-chornobyl/maps/the-zone-map
-* https://map.stalker.wiki
+* There is a new high-effort community map (I am not involved, I don't do community work): https://map.stalker.wiki
 
 ### Maptalks Issues
 
