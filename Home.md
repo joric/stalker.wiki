@@ -27,7 +27,7 @@ The map has been updated to game version 2.0.2 (23 Aug 2026).
 
 My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
 
-* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (plus a separate download for DLC configs)
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (also features separate download for DLC configs)
 * https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (my own bin to cfg converter, experimental)
 
 You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options and then choose to install only The Lesser Zone Kit, which is only around 1.85 GB.
