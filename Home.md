@@ -39,6 +39,9 @@ There are issues with new DLC now because cfg.bin files cannot be read. This pro
 
 Clone repo, run npm install, npx tsc, then:
 
+<details>
+<summary>export.mjs</summary>
+
 ```export.mjs
 import { readBinaryCfg } from './binCfgParser.mts';
 import fs from 'fs/promises';
@@ -49,9 +52,9 @@ async function convertCfgBinToJson(inputFilePath, outputFilePath) {
     const parsedData = readBinaryCfg(binData);
     const jsonOutput = JSON.stringify(parsedData, null, 2);
     await fs.writeFile(outputFilePath, jsonOutput, 'utf8');
-    console.log(`✅ Successfully converted ${inputFilePath} to ${outputFilePath}`);
+    console.log(`Successfully converted ${inputFilePath} to ${outputFilePath}`);
   } catch (error) {
-    console.error('❌ Error during conversion:', error.message);
+    console.error('Error during conversion:', error.message);
     console.error('Stack:', error.stack);
   }
 }
@@ -60,6 +63,8 @@ const inputFile = './test.cfg.bin';
 const outputFile = './test.json';
 convertCfgBinToJson(inputFile, outputFile);
 ```
+
+</details>
 
 It only saves JSON files though. Working on it.
 
