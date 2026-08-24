@@ -400,7 +400,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 
 * https://github.com/sdwvit/S2CfgToJSON Stalker 2 CFG to JSON Converter
 
-## Community Maps
+### Community Maps
 
 There's a petition to bring back Korogod, with an example map and art:
 
