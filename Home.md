@@ -33,6 +33,8 @@ There is also a bin2cfg converter, based on https://github.com/sdwvit/S2CfgToJSO
 
 * https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (seems to work fine, updated the DLC markers)
 
+You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options and then choose to install only The Lesser Zone Kit, which is only around 1.85 GB.
+
 ## Cheats
 
 You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
