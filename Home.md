@@ -68,7 +68,7 @@ convertCfgBinToJson(inputFile, outputFile);
 
 It only saves JSON files though. Working on it.
 
-Binary file parser appears to be written by @thexii, he also makes a map: https://github.com/thexii/stalker-map
+Binary file parser PR appears to be written by @thexii, he also makes a map: https://github.com/thexii/stalker-map
 
 ## Cheats
 
