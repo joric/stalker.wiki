@@ -2,9 +2,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 * **New!** There is a high-effort community map (I am not involved, I don't do community work): https://map.stalker.wiki
 
-The map has been updated to game version 2.0.2 (2026-08-23). DLC items are from 1.5.3, bin files are not decoded yet.
-
-There are multiple issues with the 2.0 update, working on it. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 for now. Maybe this helps https://github.com/sdwvit/S2CfgToJSON
+The map has been updated to game version 2.0.2 (2026-08-23).
 
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
@@ -35,38 +33,7 @@ The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK 
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to export directory).
 
-There are issues with new DLC now because cfg.bin files cannot be read. This project may help:
-
-* https://github.com/sdwvit/S2CfgToJSON
-
-It only saves JSON files though. Working on it. Clone repo, run npm install, npx tsc, then:
-
-<details>
-<summary>export.mjs</summary>
-
-```export.mjs
-import { readBinaryCfg } from './binCfgParser.mts';
-import fs from 'fs/promises';
-
-async function convertCfgBinToJson(inputFilePath, outputFilePath) {
-  try {
-    const binData = await fs.readFile(inputFilePath);
-    const parsedData = readBinaryCfg(binData);
-    const jsonOutput = JSON.stringify(parsedData, null, 2);
-    await fs.writeFile(outputFilePath, jsonOutput, 'utf8');
-    console.log(`Successfully converted ${inputFilePath} to ${outputFilePath}`);
-  } catch (error) {
-    console.error('Error during conversion:', error.message);
-    console.error('Stack:', error.stack);
-  }
-}
-
-const inputFile = './test.cfg.bin';
-const outputFile = './test.json';
-convertCfgBinToJson(inputFile, outputFile);
-```
-
-</details>
+I also wrote a test bin2cfg converter to convert files from dlc based on this https://github.com/sdwvit/S2CfgToJSON
 
 Binary file parser PR written by @thexii: https://github.com/thexii/stalker-map / https://stalker-map.online/en/map/hoc
 
