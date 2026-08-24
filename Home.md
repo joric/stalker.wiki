@@ -29,7 +29,7 @@ There are multiple issues with the 2.0 update, working on it. The 2.0 tilesets a
 * Run `build_markers.py` to build markers (delete `cache.json` first, if exists), run `build_sprites.py` to build sprites.
 * Run `copy_lang.cmd` to export languages, `copy_images.cmd` to copy images.
 
-### cfg.bin
+### CFG Format
 
 The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the .cfg dump in text format here, it's a dump from the 700Gb SDK ZoneKit:
 
