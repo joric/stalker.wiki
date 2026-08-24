@@ -25,7 +25,7 @@ The map has been updated to game version 2.0.2 (23 Aug 2026).
 * Run `build_markers.py` to build markers (delete `cache.json` first, if exists), run `build_sprites.py` to build sprites.
 * Run `copy_lang.cmd` to export languages, `copy_images.cmd` to copy images.
 
-The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the .cfg dump in text format here, it's a dump from the 700Gb SDK ZoneKit (There's also DLC dump from 1.5.3):
+The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You can download the .cfg dump in text format here, it's a dump from the 700Gb SDK ZoneKit (There's also DLC dump from 1.5.3):
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to export directory).
 
