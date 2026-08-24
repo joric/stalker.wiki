@@ -402,10 +402,9 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 
 ### Community Maps
 
-There's a petition to bring back Korogod, with an example map and art:
-
 * https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
 * https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
+* https://map.stalker.wiki
 
 ## References
 
