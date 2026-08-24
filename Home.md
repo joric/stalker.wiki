@@ -25,13 +25,10 @@ The map has been updated to game version 2.0.2 (23 Aug 2026).
 * Run `build_markers.py` to build markers (delete `cache.json` first, if exists), run `build_sprites.py` to build sprites.
 * Run `copy_lang.cmd` to export languages, `copy_images.cmd` to copy images.
 
-The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You can download the .cfg dump in text format here, it's a dump from the 700Gb SDK ZoneKit (There's also DLC dump from 1.5.3):
+My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
 
-* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to export directory).
-
-There is also a bin2cfg converter, based on https://github.com/sdwvit/S2CfgToJSON (binary reader PR by @thexii).
-
-* https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (seems to work fine, updated the DLC markers)
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (dumped game and DLC from 1.5.3).
+* https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (my own bin to cfg converter)
 
 You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options and then choose to install only The Lesser Zone Kit, which is only around 1.85 GB.
 
