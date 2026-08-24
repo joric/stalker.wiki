@@ -30,7 +30,7 @@ My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg fil
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (also features separate download for DLC configs)
 * https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (my own bin to cfg converter, experimental)
 
-You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options and then choose to install only The Lesser Zone Kit, which is only around 1.85 GB.
+You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options to install only The Lesser Zone Kit, which is only around 1.85 GB.
 
 I personally get base `.cfg` files from ZoneKit, and DLC configs from resources, using `bin2cfg.py` and `convert_bin.cmd`.
 
