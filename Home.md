@@ -31,7 +31,7 @@ The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK 
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to export directory).
 
-There is also a bin2cfg converter, based on https://github.com/sdwvit/S2CfgToJSON (binary reader by @thexii).
+There is also a bin2cfg converter, based on https://github.com/sdwvit/S2CfgToJSON (binary reader PR by @thexii).
 
 * https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py
 
