@@ -68,6 +68,8 @@ convertCfgBinToJson(inputFile, outputFile);
 
 It only saves JSON files though. Working on it.
 
+Binary file parser appears to be written by @thexii, he also makes a map: https://github.com/thexii/stalker-map
+
 ## Cheats
 
 You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
