@@ -418,7 +418,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 
 ## Update History
 
-* 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data from cfg2bin converter.
+* 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data from bin2cfg converter.
 * 2026-08-21 Updated to 2.0.1 (21 Aug 2026), 62902 markers.
 * 2026-08-23 Updated to 2.0 (20 Aug 2026). No DLC data.
 * 2026-01-15 Updated to 1.8.1.
