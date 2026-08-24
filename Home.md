@@ -375,7 +375,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1179 Stalker 2 Desolation Mod
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/559 Stalker 2 World Map
 
-### Related maps
+### Community maps
 
 * https://mapgenie.io/stalker-2-heart-of-chornobyl/maps/the-zone/
 * https://stalker-map.online/map/hoc
