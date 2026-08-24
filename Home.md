@@ -363,7 +363,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://store.epicgames.com/en-US/p/stalker-2-zone-kit
 * https://support.stalker2.com/hc/en-us/sections/36534422256017-The-Modder-s-Zone
 
-## References
+## Related Projects
 
 ### Modding
 
@@ -381,10 +381,6 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://stalker-map.online/map/hoc
 * https://gamevlg.com/stalker-2/maps
 * https://www.gamerguides.com/stalker-2-heart-of-chornobyl/maps/the-zone-map
-
-### My maps
-
-* https://github.com/joric/maps/wiki
 
 ### Maptalks Issues
 
@@ -410,3 +406,7 @@ There's a petition to bring back Korogod, with an example map and art:
 
 * https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
 * https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
+
+## References
+
+* https://github.com/joric/maps/wiki
