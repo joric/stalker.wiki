@@ -1,6 +1,6 @@
 Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis.
 
-* **New!** There is a high-effort community map (I am not involved, I don't do community work): https://map.stalker.wiki
+* **New!** There is a new high-effort community map (I am not involved, I don't do community work): https://map.stalker.wiki
 
 The map has been updated to game version 2.0.2 (23 Aug 2026).
 
