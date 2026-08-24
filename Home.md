@@ -33,6 +33,36 @@ The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK 
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to the corresponding export directory)
 
+There are issues with new DLC now because cfg.bin files cannot be read. This project may help:
+
+* https://github.com/sdwvit/S2CfgToJSON
+
+Clone repo, run npm install, npx tsc, then:
+
+```export.mjs
+import { readBinaryCfg } from './binCfgParser.mts';
+import fs from 'fs/promises';
+
+async function convertCfgBinToJson(inputFilePath, outputFilePath) {
+  try {
+    const binData = await fs.readFile(inputFilePath);
+    const parsedData = readBinaryCfg(binData);
+    const jsonOutput = JSON.stringify(parsedData, null, 2);
+    await fs.writeFile(outputFilePath, jsonOutput, 'utf8');
+    console.log(`✅ Successfully converted ${inputFilePath} to ${outputFilePath}`);
+  } catch (error) {
+    console.error('❌ Error during conversion:', error.message);
+    console.error('Stack:', error.stack);
+  }
+}
+
+const inputFile = './test.cfg.bin';
+const outputFile = './test.json';
+convertCfgBinToJson(inputFile, outputFile);
+```
+
+It only saves JSON files though. Working on it.
+
 ## Cheats
 
 You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
