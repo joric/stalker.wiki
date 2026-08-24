@@ -33,7 +33,7 @@ There are multiple issues with the 2.0 update, working on it. The 2.0 tilesets a
 
 The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the .cfg dump in text format here, it's a dump from the 700Gb SDK ZoneKit:
 
-* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to export directory). There's also DLC dump from 1.5.3.
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to export directory). There's also DLC from 1.5.3.
 
 There are issues with new DLC now because cfg.bin files cannot be read. This project may help:
 
