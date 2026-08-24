@@ -2,15 +2,19 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 * **New!** There is a high-effort community map (I am not involved, I don't do community work): https://map.stalker.wiki
 
-The map has been updated to game version 2.0.2 (2026-08-23). There are multiple issues with the new update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 with available text cfg from 2.0.2. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. There are 62902 markers in this version.
-
-For SSP-100M (deluxe edition) look for `HeavyAnomaly_SIRCA_Armor` looks like it's completely scripted.
+The map has been updated to game version 2.0.2 (2026-08-23).
 
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
 * Issue tracker: https://github.com/joric/stalker/issues
 * Titleset repository: https://joric.github.io/stalker2_tileset
 * Reddit: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
+
+## Update History
+
+There are multiple issues with the 2.0.2 update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 with available text cfg from 2.0.2. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. There are 62902 markers in this version.
+
+For SSP-100M (deluxe edition) look for `HeavyAnomaly_SIRCA_Armor` looks like it's completely scripted.
 
 ## Usage
 
