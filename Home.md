@@ -35,7 +35,7 @@ The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK 
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (put them to the corresponding export directory)
 
-There are issues with new DLC now because cfg.bin files cannot be read. This project may help:
+There's also DLC dump from 1.5.3. There are issues with new DLC now because cfg.bin files cannot be read. This project may help:
 
 * https://github.com/sdwvit/S2CfgToJSON
 
