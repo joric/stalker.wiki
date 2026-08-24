@@ -2,7 +2,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 * **New!** There is a high-effort community map (I am not involved, I don't do community work): https://map.stalker.wiki
 
-The map has been updated to game version 2.0 (2026-08-20). There are multiple issues with the new update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old map.
+The map has been updated to game version 2.0 (2026-08-20). There are multiple issues with the new update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset.
 
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
