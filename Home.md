@@ -10,12 +10,6 @@ The map has been updated to game version 2.0.2 (2026-08-23).
 * Titleset repository: https://joric.github.io/stalker2_tileset
 * Reddit: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 
-## Update History
-
-There are multiple issues with the 2.0.2 update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 with available text cfg from 2.0.2. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. There are 62902 markers in this version.
-
-For SSP-100M (deluxe edition) look for `HeavyAnomaly_SIRCA_Armor` looks like it's completely scripted.
-
 ## Usage
 
 * Use search box to find stuff (finds in currently selected language across all fields).
@@ -411,6 +405,12 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 
 * https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
 * https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
+
+## Update History
+
+There are multiple issues with the 2.0.2 update, working on it. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 with available text cfg from 2.0.2. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. There are 62902 markers in this version.
+
+For SSP-100M (deluxe edition) look for `HeavyAnomaly_SIRCA_Armor` looks like it's completely scripted.
 
 ## References
 
