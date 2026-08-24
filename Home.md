@@ -35,7 +35,7 @@ There is also a bin2cfg converter, based on https://github.com/sdwvit/S2CfgToJSO
 
 You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options and then choose to install only The Lesser Zone Kit, which is only around 1.85 GB.
 
-I personally get base configs from ZoneKit and DLC configs from the game, postprocessed with `bin2cfg.py` via `convert_bin.cmd`.
+I personally get base configs from ZoneKit and DLC configs from the game, with `bin2cfg.py` via `convert_bin.cmd`.
 
 ## Cheats
 
