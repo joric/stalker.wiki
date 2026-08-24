@@ -4,7 +4,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 The map has been updated to game version 2.0.2 (2026-08-23). DLC items are from 1.5.3, bin files are not decoded yet.
 
-There are multiple issues with the 2.0 update, working on it. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 with available text cfg from 2.0. Maybe this helps https://github.com/sdwvit/S2CfgToJSON
+There are multiple issues with the 2.0 update, working on it. The 2.0 tilesets are smaller than in 1.5 (they went from 64k to 16k), you can select `T_WorldMap_UDIM` (bottom left corner) for the old 64k tileset. DLC data is unavailable because bin format is not yet reverse-engineered. I used DLC data from 1.5.3 for now. Maybe this helps https://github.com/sdwvit/S2CfgToJSON
 
 * Live map: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
