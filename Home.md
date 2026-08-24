@@ -33,7 +33,7 @@ The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK 
 
 There is also a bin2cfg converter, based on https://github.com/sdwvit/S2CfgToJSON (binary reader PR by @thexii).
 
-* https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py
+* https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (seems to work fine, updated the DLC markers)
 
 ## Cheats
 
