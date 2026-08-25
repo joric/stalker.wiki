@@ -23,7 +23,7 @@ The map has been updated to game version 2.0.2 (23 Aug 2026).
 * Put mapping file ([Stalker2.usmap](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116)) to the game root directory (you can dump your own mapping with [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)).
 * Run `export_assets.cmd` to export base assets (re-run it if `build_markers.py` generates new `missing_files.txt`).
 * Run `build_markers.py` to build markers (delete `cache.json` first, if exists), run `build_sprites.py` to build sprites.
-* Run `copy_lang.cmd` to export languages, `copy_images.cmd` to copy images.
+* Run `copy_lang.cmd` to export languages, `build_icons.py` to copy icons (may need re-run `export_assets.cmd`).
 
 My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
 
