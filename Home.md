@@ -393,7 +393,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 ### Community Tilesets
 
 * https://www.reddit.com/r/stalker/comments/1ncs6nj/topographic_map_stalker_2_v04/ 
-* https://www.reddit.com/r/stalker/comments/1hjk56o/the_map_in_voronins_room_duty_base_shows_an_older/ "Diegetic" map
+* https://www.reddit.com/r/stalker/comments/1hjk56o/the_map_in_voronins_room_duty_base_shows_an_older/
 
 ### Maptalks Issues
 
