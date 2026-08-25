@@ -1,5 +1,7 @@
 Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis.
 
+* **New!** Wrote bin to cfg converter to convert DLC: https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py
+
 The map has been updated to game version 2.0.2 (23 Aug 2026).
 
 * Live map: https://joric.github.io/stalker/
