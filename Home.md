@@ -65,6 +65,8 @@ You will need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalk
 
 * Localization script: https://github.com/joric/stalker/blob/main/scripts/copy_lang.cmd
 
+Since 2.0 update there is no LocalizationDB so I just convert locres files to json, no need in S2HOC.
+
 ## Regions
 
 See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset`, it's a texture that marks regions. Every region is different color. It's not very fixed function pipeline friendly because it needs pixel access. The exported 2048x2048 png file is just 20 kb though.
