@@ -390,6 +390,11 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://www.gamerguides.com/stalker-2-heart-of-chornobyl/maps/the-zone-map
 * https://map.stalker.wiki - a new high-effort community map (I am not involved, I don't do community work)
 
+### Community Tilesets
+
+* https://www.reddit.com/r/stalker/comments/1ncs6nj/topographic_map_stalker_2_v04/ 
+* https://www.reddit.com/r/stalker/comments/1hjk56o/the_map_in_voronins_room_duty_base_shows_an_older/ "Diegetic" map
+
 ### Maptalks Issues
 
 * https://github.com/maptalks/maptalks.js/issues/2488 Markers depth
