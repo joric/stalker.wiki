@@ -323,9 +323,6 @@ The `EQ110_HermitPDA` is added to Hermit's backpack via quest connector `EQ110_P
 
 ## Misc
 
-<details>
-<summary>Click to expand</summary>
-
 Hints from STALKER G.A.M.M.A discord (https://discord.gg/8qg377vE54) and other sources, added comments.
 
 ### Item Properties
@@ -406,6 +403,9 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
 
 ## Update History
+
+<details>
+<summary>Click to expand</summary>
 
 * 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data from bin2cfg converter.
 * 2026-08-21 Updated to 2.0.1 (21 Aug 2026), 62902 markers.
