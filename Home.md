@@ -4,12 +4,6 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 The map has been updated to game version 2.0.2 (23 Aug 2026).
 
-* Live map: https://joric.github.io/stalker/
-* Source code: https://github.com/joric/stalker/
-* Issue tracker: https://github.com/joric/stalker/issues
-* Titleset repository: https://joric.github.io/stalker2_tileset
-* Reddit: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
-
 <details>
 <summary>Update History (click to expand)</summary>
 
@@ -24,6 +18,12 @@ The map has been updated to game version 2.0.2 (23 Aug 2026).
 * 2025-03-03 First commit.
 
 </details>
+
+* Live map: https://joric.github.io/stalker/
+* Source code: https://github.com/joric/stalker/
+* Issue tracker: https://github.com/joric/stalker/issues
+* Titleset repository: https://joric.github.io/stalker2_tileset
+* Reddit: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 
 ## Usage
 
