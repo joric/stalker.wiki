@@ -47,6 +47,8 @@ My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg fil
 
 You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options to install only The Lesser Zone Kit, which is only around 1.85 GB.
 
+Since 2.0.3 I updated the script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% exported. They kind of packed everything in a single file now. It was 151k files in the main game now it's only 117 but large files.
+
 ## Cheats
 
 You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
