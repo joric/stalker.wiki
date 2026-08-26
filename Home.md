@@ -10,6 +10,21 @@ The map has been updated to game version 2.0.2 (23 Aug 2026).
 * Titleset repository: https://joric.github.io/stalker2_tileset
 * Reddit: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 
+<details>
+<summary>Update History (click to expand)</summary>
+
+* 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data from bin2cfg converter.
+* 2026-08-21 Updated to 2.0.1 (21 Aug 2026), 62902 markers.
+* 2026-08-23 Updated to 2.0 (20 Aug 2026). No DLC data.
+* 2026-01-15 Updated to 1.8.1 (18 Dec 2025).
+* 2025-11-19 Updated to 1.7 (17 Nov 2025).
+* 2025-09-26 Updated to 1.6 (23 Sep 2025).
+* 2025-07-04 Updated to 1.5 (25 Jun 2025).
+* 2025-06-20 Updated to 1.4.2 (29 May 2025).
+* 2025-03-03 First commit.
+
+</details>
+
 ## Usage
 
 * Use search box to find stuff (finds in currently selected language across all fields).
@@ -403,23 +418,6 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
 * https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker
 * https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
-
-## Update History
-
-<details>
-<summary>Click to expand</summary>
-
-* 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data from bin2cfg converter.
-* 2026-08-21 Updated to 2.0.1 (21 Aug 2026), 62902 markers.
-* 2026-08-23 Updated to 2.0 (20 Aug 2026). No DLC data.
-* 2026-01-15 Updated to 1.8.1 (18 Dec 2025).
-* 2025-11-19 Updated to 1.7 (17 Nov 2025).
-* 2025-09-26 Updated to 1.6 (23 Sep 2025).
-* 2025-07-04 Updated to 1.5 (25 Jun 2025).
-* 2025-06-20 Updated to 1.4.2 (29 May 2025).
-* 2025-03-03 First commit.
-
-</details>
 
 ## References
 
