@@ -54,6 +54,17 @@ You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com
 
 More console commands and item names: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
+## CFG Files
+
+My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
+
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (also features separate download for DLC configs)
+* https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (my own bin to cfg converter, experimental)
+
+You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options to install only The Lesser Zone Kit, which is only around 1.85 GB.
+
+Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% converted. They pack all folders in single files now. It was 151k files in the main game now it's only 117.
+
 ## Tileset
 
 The PDA map is in `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`, it is a 65536х65536 virtual texture. UDIM stands for [U-Dimension](https://dev.epicgames.com/documentation/en-us/unreal-engine/streaming-virtual-texturing-in-unreal-engine) (it is a texture naming convention that enables multiple texture images to map to separate UV regions). It is not an asset FModel can process (see [#127](https://github.com/FabianFG/CUE4Parse/pull/127)), you need to extract raw bitmap data and convert it to typical container/format. You can use ZenTools to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. The virtual texture is simply a bunch of tiles (in a lossy 6:1 DXT1 compression format) stiched together (the raw data size of the compressed 3GB would be over 18 GB). I've made scripts that can export virtual textures from .ubulk in a custom number of chunks.
@@ -104,17 +115,6 @@ To identify the markers, draw them all in the square CRS (about 812900 units wid
 The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [UE5 Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
 
 * Markers script: https://github.com/joric/stalker/blob/main/scripts/build_markers.py
-
-## CFG Files
-
-My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
-
-* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (also features separate download for DLC configs)
-* https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (my own bin to cfg converter, experimental)
-
-You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options to install only The Lesser Zone Kit, which is only around 1.85 GB.
-
-Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% converted. They pack all folders in single files now. It was 151k files in the main game now it's only 117.
 
 ## OOB Markers
 
