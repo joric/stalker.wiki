@@ -60,6 +60,8 @@ You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com
 
 More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
+To spawn ammo, `XCreateItemInInventoryByID Ammo_Rocket 0 20 1` - gives 20 rockets.
+
 ## Tileset
 
 The PDA map is in `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`, it is a 65536х65536 virtual texture. UDIM stands for [U-Dimension](https://dev.epicgames.com/documentation/en-us/unreal-engine/streaming-virtual-texturing-in-unreal-engine) (it is a texture naming convention that enables multiple texture images to map to separate UV regions). It is not an asset FModel can process (see [#127](https://github.com/FabianFG/CUE4Parse/pull/127)), you need to extract raw bitmap data and convert it to typical container/format. You can use ZenTools to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. The virtual texture is simply a bunch of tiles (in a lossy 6:1 DXT1 compression format) stiched together (the raw data size of the compressed 3GB would be over 18 GB). I've made scripts that can export virtual textures from .ubulk in a custom number of chunks.
