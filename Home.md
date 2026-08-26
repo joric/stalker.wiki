@@ -60,7 +60,7 @@ You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com
 
 More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
-To spawn ammo, `XCreateItemInInventoryByID Ammo_Rocket 0 20 1` - gives 20 rockets.
+To spawn ammo, `XCreateItemInInventoryByID A939S 0 500 1` - gives 500 ammo.
 
 ## Tileset
 
