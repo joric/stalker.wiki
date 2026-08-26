@@ -52,7 +52,7 @@ More console commands and item names: https://steamcommunity.com/sharedfiles/fil
 * Run `export_assets.cmd` to export base assets (re-run it if `build_markers.py` generates new `missing_files.txt`).
 * Run `build_markers.py` to build markers (delete `cache.json` first, if exists), run `build_sprites.py` to build sprites.
 * Run `copy_lang.cmd` to export languages, `build_icons.py` to copy icons (may need `export_assets.cmd` re-run).
-* Or, you can just run `full_rebuild.cmd` to clean-up and rebuild everything.
+* Or, you can just run `full_rebuild.cmd` to clean-up and rebuild everything (also converts cfg files).
 
 ## CFG Files
 
