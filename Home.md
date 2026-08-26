@@ -47,8 +47,6 @@ My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg fil
 
 You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options to install only The Lesser Zone Kit, which is only around 1.85 GB.
 
-I personally get base `.cfg` files from ZoneKit, and DLC configs from resources, using `bin2cfg.py` and `convert_bin.cmd`.
-
 ## Cheats
 
 You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
