@@ -323,6 +323,9 @@ The `EQ110_HermitPDA` is added to Hermit's backpack via quest connector `EQ110_P
 
 ## Misc
 
+<details>
+<summary>Click to expand</summary>
+
 Hints from STALKER G.A.M.M.A discord (https://discord.gg/8qg377vE54) and other sources, added comments.
 
 ### Item Properties
@@ -372,8 +375,6 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://store.epicgames.com/en-US/p/stalker-2-zone-kit
 * https://support.stalker2.com/hc/en-us/sections/36534422256017-The-Modder-s-Zone
 
-## Related Projects
-
 ### Modding
 
 * https://rentry.org/TravesS2moddingBible Stalker 2 Modding Bible
@@ -387,10 +388,8 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 ### Community maps
 
 * https://mapgenie.io/stalker-2-heart-of-chornobyl/maps/the-zone/
-* https://stalker-map.online/map/hoc (super cool, source code https://github.com/thexii/stalker-map)
 * https://gamevlg.com/stalker-2/maps
 * https://www.gamerguides.com/stalker-2-heart-of-chornobyl/maps/the-zone-map
-* https://map.stalker.wiki - a new high-effort community map (I am not involved, I don't do community work)
 
 ### Community Tilesets
 
@@ -418,6 +417,11 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * 2025-06-20 Updated to 1.4.2 (29 May 2025).
 * 2025-03-03 First commit.
 
+</details>
+
 ## References
 
 * https://github.com/joric/maps/wiki
+* https://stalker-map.online/map/hoc (super cool, source code https://github.com/thexii/stalker-map)
+* https://map.stalker.wiki - a high-effort community map (I am not involved, I don't do community work)
+
