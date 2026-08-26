@@ -1,8 +1,8 @@
 Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis. Also see [bin2cfg](https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py) converter.
 
 <details>
-<summary>Update history (click to expand)</summary>
-<br>
+<summary>Update history (click to expand)</summary><br>
+
 * 2026-08-26 Updated to 2.0.3 (26 Aug 2026), 74247 markers. All data converted with bin2cfg.
 * 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data uses bin2cfg converter.
 * 2026-08-23 Updated to 2.0.1 (21 Aug 2026), 62902 markers.
