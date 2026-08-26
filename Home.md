@@ -1,6 +1,6 @@
 Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis.
 
-* 2026-08-26 Updated to 2.0.3 (26 Aug 2026), 74247 markers. All data from bin2cfg converter.
+* 2026-08-26 Updated to 2.0.3 (26 Aug 2026), 74247 markers. All data converted with bin2cfg converter.
 
 <details>
 <summary>Update history (click to expand)</summary>
