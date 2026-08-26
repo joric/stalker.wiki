@@ -57,10 +57,10 @@ You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com
 * Use `XSetNoClipGSC` for noclip, e.g. `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
 * Use `XStartQuestNodeBySID` to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 * Use `XStartQuest` to start quests (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
+* To spawn ammo, `XCreateItemInInventoryByID A939S 0 500 1` - gives 500 9.39mm bullets.
+* `XAddMoneyToPlayer Value` gives money.
 
-More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
-
-To spawn ammo, `XCreateItemInInventoryByID A939S 0 500 1` - gives 500 ammo.
+More console commands and item names: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
 ## Tileset
 
