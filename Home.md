@@ -54,9 +54,9 @@ More console commands and item names: https://steamcommunity.com/sharedfiles/fil
 * Run `copy_lang.cmd` to export languages, `build_icons.py` to copy icons (may need `export_assets.cmd` re-run).
 * Or, you can just run `full_rebuild.cmd` to clean-up and rebuild everything.
 
-## CFG Files
+## Config Files
 
-My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
+My parser reads Stalker 2 text files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (also features separate download for DLC configs)
 * https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (my own bin to cfg converter, experimental)
