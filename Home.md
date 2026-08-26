@@ -116,7 +116,7 @@ You can also get the base game configs (not DLC) from ZoneKit. You don't have to
 
 Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% converted. They pack all folders in single files now. It was 151k files in the main game now it's only 117.
 
-### OOB Markers
+## OOB Markers
 
 Some markers appear out of bounds. Markers at the top left corner are usually out of place because they are not filtered by level name and they have their own coordinate system. They should be filtered by WorldMap_WP (except some service markers). Markers at the top right are totally legit, there is a test site on the main map.
 
