@@ -40,17 +40,6 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * Run `copy_lang.cmd` to export languages, `build_icons.py` to copy icons (may need `export_assets.cmd` re-run).
 * Or, you can just run `full_rebuild.cmd` to clean-up and rebuild everything.
 
-## Formats
-
-My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
-
-* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (also features separate download for DLC configs)
-* https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (my own bin to cfg converter, experimental)
-
-You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options to install only The Lesser Zone Kit, which is only around 1.85 GB.
-
-Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% converted. They pack all folders in single files now. It was 151k files in the main game now it's only 117.
-
 ## Cheats
 
 You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
@@ -115,6 +104,15 @@ To identify the markers, draw them all in the square CRS (about 812900 units wid
 The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [UE5 Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
 
 * Markers script: https://github.com/joric/stalker/blob/main/scripts/build_markers.py
+
+My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
+
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (also features separate download for DLC configs)
+* https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py (my own bin to cfg converter, experimental)
+
+You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options to install only The Lesser Zone Kit, which is only around 1.85 GB.
+
+Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% converted. They pack all folders in single files now. It was 151k files in the main game now it's only 117.
 
 ### OOB Markers
 
