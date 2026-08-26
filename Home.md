@@ -105,6 +105,8 @@ The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 10
 
 * Markers script: https://github.com/joric/stalker/blob/main/scripts/build_markers.py
 
+## CFG Files
+
 My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653 (also features separate download for DLC configs)
