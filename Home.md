@@ -38,6 +38,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * Run `export_assets.cmd` to export base assets (re-run it if `build_markers.py` generates new `missing_files.txt`).
 * Run `build_markers.py` to build markers (delete `cache.json` first, if exists), run `build_sprites.py` to build sprites.
 * Run `copy_lang.cmd` to export languages, `build_icons.py` to copy icons (may need `export_assets.cmd` re-run).
+* Or, you can just run `full_rebuild.cmd` (on game updates) to clean-up and rebuild everything.
 
 My parser uses text config files. The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. You have options:
 
