@@ -5,8 +5,6 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 <details>
 <summary>The map has been updated to game version 2.0.2 (23 Aug 2026). Click to view update history.</summary>
 
-<hr>
-
 * 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data from bin2cfg converter.
 * 2026-08-23 Updated to 2.0.1 (21 Aug 2026), 62902 markers.
 * 2026-08-21 Updated to 2.0 (20 Aug 2026). No DLC data.
@@ -16,8 +14,6 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * 2025-07-04 Updated to 1.5 (25 Jun 2025).
 * 2025-06-20 Updated to 1.4.2 (29 May 2025).
 * 2025-03-03 First commit.
-
-<hr>
 
 </details>
 
