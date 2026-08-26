@@ -31,15 +31,6 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * Use chain icon to copy map address to clipboard to share backlinks.
 * You can also backlink with a search term, e.g. http://joric.github.io/stalker/#kora-1911
 
-## Development
-
-* Download latest [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) from the releases section, add exe to system path.
-* Put mapping file ([Stalker2.usmap](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116)) to the game root directory (you can dump your own mapping with [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)).
-* Run `export_assets.cmd` to export base assets (re-run it if `build_markers.py` generates new `missing_files.txt`).
-* Run `build_markers.py` to build markers (delete `cache.json` first, if exists), run `build_sprites.py` to build sprites.
-* Run `copy_lang.cmd` to export languages, `build_icons.py` to copy icons (may need `export_assets.cmd` re-run).
-* Or, you can just run `full_rebuild.cmd` to clean-up and rebuild everything.
-
 ## Cheats
 
 You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
@@ -53,6 +44,15 @@ You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com
 * `XAddMoneyToPlayer Value` gives money.
 
 More console commands and item names: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
+
+## Development
+
+* Download latest [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) from the releases section, add exe to system path.
+* Put mapping file ([Stalker2.usmap](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116)) to the game root directory (you can dump your own mapping with [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases)).
+* Run `export_assets.cmd` to export base assets (re-run it if `build_markers.py` generates new `missing_files.txt`).
+* Run `build_markers.py` to build markers (delete `cache.json` first, if exists), run `build_sprites.py` to build sprites.
+* Run `copy_lang.cmd` to export languages, `build_icons.py` to copy icons (may need `export_assets.cmd` re-run).
+* Or, you can just run `full_rebuild.cmd` to clean-up and rebuild everything.
 
 ## CFG Files
 
