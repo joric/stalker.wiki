@@ -3,7 +3,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * **New!** Bin to cfg converter for Stalker 2 DLC data: https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py
 
 <details>
-<summary>The map has been updated to game version 2.0.2 (23 Aug 2026). Click to view update history.</summary>
+<summary>The map has been updated to game version 2.0.2 (23 Aug 2026). Click to show update history.</summary>
 
 * 2026-08-25 Updated to 2.0.2 (23 Aug 2026), 74480 markers. DLC data from bin2cfg converter.
 * 2026-08-23 Updated to 2.0.1 (21 Aug 2026), 62902 markers.
