@@ -1,4 +1,4 @@
-Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis. Also see [bin2cfg](https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py) converter.
+Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis. Also see my [bin2cfg](https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py) converter.
 
 <details>
 <summary>Map updated to game version 2.0.3 (click to expand)</summary><br>
