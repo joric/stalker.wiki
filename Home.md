@@ -35,7 +35,10 @@ You can see the most recent Steam updates here: https://steamdb.info/app/1643320
 
 ## Cheats
 
-You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
+<details>
+<summary>You need some cheats to teleport and get inventory (click to expand)</summary><br>
+
+Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
 
 * Use `XTeleportTo <x> <y> <z>` to jump to location, e.g. `XTeleportTo 446880 654920 -2150` (Rookie Village).
 * Use `XSetFactionGodMode Player true` or `UETools_God` for god mode (`XSetGodMode true` does not work).
@@ -58,6 +61,8 @@ XCreateItemInInventoryByID A939S 0 500 1 # 500x 9x39 ammo for AS Lavina and Rhin
 XCreateItemInInventoryByID DLC01_GunZulu_SG 0 1 1 # Maxed-out D-12 shotgun
 XCreateItemInInventoryByID A012D 0 250 1 # 250x 12x70mm buckshot shotgun ammo
 ```
+
+</details>
 
 ## Development
 
