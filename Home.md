@@ -54,7 +54,7 @@ XCreateItemInInventoryByID HeavyAnomaly_SIRCA_Armor 0 1 1 # SSP-100M SIRCAA Armo
 XCreateItemInInventoryByID GunLavina_ST 0 1 1 # AS Lavina
 XCreateItemInInventoryByID GunLavina_MagIncreased  0 1 1 # 30x magazine for AS Lavina
 XCreateItemInInventoryByID GunRhino_HG 0 1 1 # Magnum revolver that uses 9x39 ammo
-XCreateItemInInventoryByID A939S 0 500 1 # 500 9x39 ammo for AS Lavina and Rhino
+XCreateItemInInventoryByID A939S 0 500 1 # 500x 9x39 ammo for AS Lavina and Rhino
 XCreateItemInInventoryByID DLC01_GunZulu_SG 0 1 1 # Maxed-out D-12 shotgun
 XCreateItemInInventoryByID A012D 0 250 1 # 250x 12x70mm buckshot shotgun ammo
 ```
