@@ -22,7 +22,7 @@ You can see the most recent Steam updates here: https://steamdb.info/app/1643320
 * Source code: https://github.com/joric/stalker/
 * Issue tracker: https://github.com/joric/stalker/issues
 * Titleset repository: https://joric.github.io/stalker2_tileset
-* Reddit: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
+* Reddit post: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 
 ## Usage
 
