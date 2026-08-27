@@ -33,8 +33,6 @@ You can see the most recent Steam updates here: https://steamdb.info/app/1643320
 * Use chain icon to copy map address to clipboard to share backlinks.
 * You can also backlink with a search term, e.g. http://joric.github.io/stalker/#kora-1911
 
-## Cheats
-
 <details>
 <summary>You need some cheats to teleport and get inventory (click to expand)</summary><br>
 
