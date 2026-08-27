@@ -421,6 +421,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://www.gamerguides.com/stalker-2-heart-of-chornobyl/maps/the-zone-map
 * https://stalker-map.online/map/hoc (super cool, source code https://github.com/thexii/stalker-map)
 * https://map.stalker.wiki - a high-effort community map (I am not involved, I don't do community work)
+* https://lootmap.gg/stalker-2/the-zone/ something new and interesting, updated to 2.0
 
 ### Community Images
 
