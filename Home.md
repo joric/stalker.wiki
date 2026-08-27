@@ -77,7 +77,7 @@ My parser reads Stalker 2 text files. The 1.6 update (2025-09-24) introduced cfg
 
 You can also get the base game configs (not DLC) from ZoneKit. You don't have to download all 700 Gb. If you add the ZoneKit to your Epic Games library, you can click the 3-dots > Options to install only The Lesser Zone Kit, which is only around 1.85 GB.
 
-Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% converted. They pack all folders in single files now. It was 151k files in the main game now it's only 117.
+Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% converted. Note they pack all folders in single files now. It was 151k files in the main game now it's only 117.
 
 ## Tileset
 
