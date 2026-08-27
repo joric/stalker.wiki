@@ -405,7 +405,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://store.epicgames.com/en-US/p/stalker-2-zone-kit
 * https://support.stalker2.com/hc/en-us/sections/36534422256017-The-Modder-s-Zone
 
-## Misc
+## Links
 
 ### Modding
 
@@ -440,7 +440,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker
 * https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
 
-## References
+### References
 
 * https://steamcommunity.com/app/1643320/discussions/
 * https://github.com/joric/maps/wiki
