@@ -438,5 +438,6 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 
 ## References
 
+* https://steamcommunity.com/app/1643320/discussions/
 * https://github.com/joric/maps/wiki
 
