@@ -45,6 +45,17 @@ You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com
 
 More console commands and item names: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
+Getting cracked:
+
+```sh
+XCreateItemInInventoryByID GunLavina_ST 0 1 1 # AS Lavina
+XCreateItemInInventoryByID GunLavina_MagIncreased  0 1 1 # 30x magazine for AS Lavina
+XCreateItemInInventoryByID GunRhino_HG 0 1 1 # Magnum revolver that uses 9x39 ammo
+XCreateItemInInventoryByID A939S 0 500 1 # 500 9x39 ammo for AS Lavina and Rhino
+XCreateItemInInventoryByID DLC01_GunZulu_SG 0 1 1 # maxed-out D-12 shotgun
+XCreateItemInInventoryByID A012D 0 250 1 # 12x70mm buckshot shotgun ammo
+```
+
 ## Development
 
 * Download latest [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) from the releases section, add exe to system path.
