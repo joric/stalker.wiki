@@ -14,6 +14,8 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * 2025-06-20 Updated to 1.4.2 (29 May 2025).
 * 2025-03-03 First commit.
 
+Actual updates here: https://steamdb.info/app/1643320/patchnotes/
+
 </details>
 
 * Live map: https://joric.github.io/stalker/
