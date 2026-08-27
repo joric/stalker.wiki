@@ -360,7 +360,8 @@ The `EQ110_HermitPDA` is added to Hermit's backpack via quest connector `EQ110_P
 
 Hints from STALKER G.A.M.M.A discord (https://discord.gg/8qg377vE54) and other sources, added comments.
 
-Item Properties
+<details>
+<summary>Item Properties (click to expand)</summary><br>
 
 _items on the ground are split into ~80k cfg files, not all of them are items tho, but its still thousands or tens of thousands of individual cfgs that contain the loose items pakchunk0-Windows\Stalker2\Content\GameLite\GameData\SpawnActorPrototypes\WorldMap_WP_
 
@@ -369,6 +370,8 @@ Note markers have SpawnType = ESpawnType::Marker, see 44DE8E9A4E838F5C0051AAB546
 _I don't remember exactly, but I think XShowUnitAndSquadUIDs RADIUS might show SIDs of items ingame, including stashes_
 
 XShowUnitAndSquadUIDs does not work. But it's an interesting idea to use UE4SS lua scripts to find items with raycasting.
+
+</details>
 
 <details>
 <summary>Virtual Textures (click to expand)</summary><br>
