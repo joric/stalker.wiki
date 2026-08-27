@@ -4,7 +4,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 <summary>The map was updated to game version 2.0.3 (click to expand)</summary><br>
 
 * 2026-08-26 Updated to 2.0.3 (26 Aug 2026), 74247 markers. All data converted with bin2cfg.
-* 2026-08-24 Updated to 2.0.2 (23 Aug 2026), 74480 markers. ZoneKit + converted DLC data.
+* 2026-08-24 Updated to 2.0.2 (23 Aug 2026), 74480 markers. Uses ZoneKit and converted DLC.
 * 2026-08-22 Updated to 2.0 (20 Aug 2026). Added DLC map. No DLC markers just yet.
 * 2026-01-15 Updated to 1.8.1 (18 Dec 2025), 62046 markers.
 * 2025-11-19 Updated to 1.7 (17 Nov 2025), 61395 markers.
