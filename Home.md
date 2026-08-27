@@ -114,6 +114,8 @@ The regions texture was autotraced to SVG with [autotracer.org](https://www.auto
 
 There is a better way to do regions, you could feed that texture to `rasterio.features.shapes` to make a GeoJSON and then optimize it in [mapshaper.org](https://mapshaper.org/). In TopoJSON polygons use a list of arc segments and there is no duplicated geometry. You can remove line intersections by running `-clean` in the mapshaper console. You can export both TopoJSON and GeoJSON (the latter is easier to render). Example script: [make_regions.py](https://gist.github.com/joric/f375c9642268cffca4e7b7160d309dec). To avoid hand re-labeling you can just hit test known markers.
 
+Subnautica 2 is fully scripted now: `mapshaper regions.json -simplify 10%% -clean -explode -o prettify ../data/regions.json`.
+
 Also speaking of tiles, you have much better option than `gentiles.py`. Vips supports non-pot alpha maps and it's faster.
 
 `vips dzsave %src% %dest% --layout google --tile-size 512 --background "0 0 0 0" --suffix .webp[Q=70] --vips-progress`
