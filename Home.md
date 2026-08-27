@@ -1,5 +1,11 @@
 Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis. Also see my [bin2cfg](https://github.com/joric/stalker/blob/main/scripts/bin2cfg.py) converter.
 
+* Live map: https://joric.github.io/stalker/
+* Source code: https://github.com/joric/stalker/
+* Issue tracker: https://github.com/joric/stalker/issues
+* Titleset repository: https://joric.github.io/stalker2_tileset
+* Reddit post: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
+
 <details>
 <summary>The map was updated to game version 2.0.3 (click to expand)</summary><br>
 
@@ -15,14 +21,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 
 You can see the most recent Steam updates here: https://steamdb.info/app/1643320/patchnotes/
 
-
 </details>
-
-* Live map: https://joric.github.io/stalker/
-* Source code: https://github.com/joric/stalker/
-* Issue tracker: https://github.com/joric/stalker/issues
-* Titleset repository: https://joric.github.io/stalker2_tileset
-* Reddit post: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 
 ## Usage
 
