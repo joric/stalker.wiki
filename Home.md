@@ -405,6 +405,8 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://store.epicgames.com/en-US/p/stalker-2-zone-kit
 * https://support.stalker2.com/hc/en-us/sections/36534422256017-The-Modder-s-Zone
 
+## Misc
+
 ### Modding
 
 * https://rentry.org/TravesS2moddingBible Stalker 2 Modding Bible
