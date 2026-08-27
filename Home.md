@@ -360,7 +360,7 @@ The `EQ110_HermitPDA` is added to Hermit's backpack via quest connector `EQ110_P
 
 Hints from STALKER G.A.M.M.A discord (https://discord.gg/8qg377vE54) and other sources, added comments.
 
-### Item Properties
+Item Properties
 
 _items on the ground are split into ~80k cfg files, not all of them are items tho, but its still thousands or tens of thousands of individual cfgs that contain the loose items pakchunk0-Windows\Stalker2\Content\GameLite\GameData\SpawnActorPrototypes\WorldMap_WP_
 
