@@ -48,6 +48,7 @@ More console commands and item names: https://steamcommunity.com/sharedfiles/fil
 Getting cracked:
 
 ```sh
+XCreateItemInInventoryByID HeavyAnomaly_SIRCA_Armor 0 1 1 # SSP-100M SIRCAA Armor
 XCreateItemInInventoryByID GunLavina_ST 0 1 1 # AS Lavina
 XCreateItemInInventoryByID GunLavina_MagIncreased  0 1 1 # 30x magazine for AS Lavina
 XCreateItemInInventoryByID GunRhino_HG 0 1 1 # Magnum revolver that uses 9x39 ammo
