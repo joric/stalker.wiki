@@ -45,7 +45,7 @@ You need cheats to teleport. Use [Simple BP ModLoader](https://www.nexusmods.com
 
 More console commands and item names: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
-Getting cracked:
+Getting cracked (2.0 update edition):
 
 ```sh
 XCreateItemInInventoryByID HeavyAnomaly_SIRCA_Armor 0 1 1 # SSP-100M SIRCAA Armor
