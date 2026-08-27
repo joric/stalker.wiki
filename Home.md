@@ -57,6 +57,7 @@ XCreateItemInInventoryByID GunRhino_HG 0 1 1 # Magnum revolver that uses 9x39 am
 XCreateItemInInventoryByID A939S 0 500 1 # 500 9x39 ammo for AS Lavina and Rhino
 XCreateItemInInventoryByID DLC01_GunZulu_SG 0 1 1 # maxed-out D-12 shotgun
 XCreateItemInInventoryByID A012D 0 250 1 # 12x70mm buckshot shotgun ammo
+XCreateItemInInventoryByID GunD12_MagLarge 0 1 1 # Saiga D-12 Drum Magazine
 ```
 
 ## Development
