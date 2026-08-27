@@ -56,9 +56,7 @@ XCreateItemInInventoryByID GunLavina_MagIncreased  0 1 1 # 30x magazine for AS L
 XCreateItemInInventoryByID GunRhino_HG 0 1 1 # Magnum revolver that uses 9x39 ammo
 XCreateItemInInventoryByID A939S 0 500 1 # 500 9x39 ammo for AS Lavina and Rhino
 XCreateItemInInventoryByID DLC01_GunZulu_SG 0 1 1 # Maxed-out D-12 shotgun
-XCreateItemInInventoryByID GunD12_SG 0 1 1 # Basic D-12 shotgun
-XCreateItemInInventoryByID GunD12_MagLarge 0 1 1 # 20x Drum Magazine for GunD12_SG
-XCreateItemInInventoryByID A012D 0 250 1 # 12x70mm buckshot shotgun ammo
+XCreateItemInInventoryByID A012D 0 250 1 # 250x 12x70mm buckshot shotgun ammo
 ```
 
 ## Development
