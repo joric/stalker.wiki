@@ -83,7 +83,7 @@ Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on floa
 <details>
 <summary>You can also use s2cfgtojson (click to expand)</summary><br>
 
-You don't have to use `bin2cfg.py` in your projects, use https://github.com/sdwvit/S2CfgToJSON. First `npm install s2cfgtojson`, then:
+I am sure https://github.com/sdwvit/S2CfgToJSON gets more updates. First `npm install s2cfgtojson`, then:
 
 ```convert.mjs
 import { Struct } from 's2cfgtojson';
