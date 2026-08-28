@@ -84,7 +84,7 @@ Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on floa
 <summary>You can also use the original npm module, s2cfgtojson, it may get more updates (click to expand)</summary><br>
 
 ```convert.mjs
-// use npm install s2cfgtojson
+// run "npm install s2cfgtojson" first
 import { Struct } from 's2cfgtojson';
 import * as fs from 'fs';
 const config = new Struct();
