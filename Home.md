@@ -45,7 +45,7 @@ Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mod
 * Use `XCreateItemInInventoryByID A939S 0 500 1` to spawn ammo (gives 500 9.39mm bullets).
 * Use `XAddMoneyToPlayer 1000000` to get money.
 
-Armor, ammo, guns and parts (use `XCreateItemInInventoryByID ID 0 Quantity Durability` to add to inventory):
+Compatible parts 2.0 edition (use `XCreateItemInInventoryByID ID 0 Quantity Durability` to add to inventory):
 
 ```
 HeavyAnomaly_SIRCA_Armor # SSP-100M Discovery SIRCAA Armor
