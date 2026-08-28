@@ -59,6 +59,13 @@ XCreateItemInInventoryByID DLC01_GunZulu_SG 0 1 1 # Maxed-out D-12 shotgun
 XCreateItemInInventoryByID A012D 0 250 1 # 250x 12x70mm buckshot shotgun ammo
 ```
 
+Just the ammo, guns and parts (use `XCreateItemInInventoryByID ID 0 Quantity Durability` to add to inventory):
+
+```
+A939S GunGvintar_ST GunLavina_ST GunLavina_MagIncreased
+A012D GunRhino_HG DLC01_GunZulu_SG
+```
+
 </details>
 
 ## Development
