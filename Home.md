@@ -26,7 +26,7 @@ You can see the most recent Steam updates here: https://steamdb.info/app/1643320
 ## Usage
 
 * Use search box to find stuff (uses currently selected language).
-* Click crosshair icon in the item popup to copy item location for the teleport command.
+* Click crosshair icon in the item popup to copy item location for the teleport console command.
 * Click on Wikipedia icon in the popup to jump to the [fandom wiki](https://stalker.fandom.com/wiki/) page about the selected item.
 * Click on item properties in the list to copy console commands to run quests related to the item.
 * Use chain icon to copy map address to clipboard to share backlinks.
