@@ -7,8 +7,9 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * Reddit post: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 
 <details>
-<summary>The map was updated to game version 2.0.3 (click to expand)</summary><br>
+<summary>The map was updated to game version 2.0.4 (click to expand)</summary><br>
 
+* 2026-08-29 Updated to 2.0.4 (28 Aug 2026), 75633 markers. Added GDN and BP_Interactable items.
 * 2026-08-26 Updated to 2.0.3 (26 Aug 2026), 74247 markers. All data converted with bin2cfg.
 * 2026-08-24 Updated to 2.0.2 (23 Aug 2026), 74480 markers. Uses ZoneKit and DLC data.
 * 2026-08-22 Updated to 2.0 (20 Aug 2026). Added DLC map. No DLC markers just yet.
