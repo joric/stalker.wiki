@@ -45,6 +45,7 @@ Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mod
 * Use `XStartQuest` to start quests (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
 * Use `XCreateItemInInventoryByID A939S 0 500 1` to spawn ammo (gives 500 9.39mm bullets).
 * Use `XAddMoneyToPlayer 1000000` to get money.
+* Use `slomo X` to speed up time (best!).
 
 Getting cracked 2.0 edition (use `XCreateItemInInventoryByID ID 0 Quantity Durability` to add to inventory):
 
