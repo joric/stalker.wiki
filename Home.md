@@ -45,26 +45,15 @@ Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mod
 * Use `XCreateItemInInventoryByID A939S 0 500 1` to spawn ammo (gives 500 9.39mm bullets).
 * Use `XAddMoneyToPlayer 1000000` to get money.
 
+Armor, ammo, guns and parts (use `XCreateItemInInventoryByID ID 0 Quantity Durability` to add to inventory):
+
+```
+HeavyAnomaly_SIRCA_Armor
+A939S GunGvintar_ST GunLavina_ST GunLavina_MagIncreased # 9.39 ammo, vintar, lavina, drum mag
+A012D GunRhino_HG DLC01_GunZulu_SG GunD12_SG # buckshot, revolver, maxed out D12, base D12
+```
+
 More console commands and item names: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
-
-Getting cracked (2.0 update edition):
-
-```sh
-XCreateItemInInventoryByID HeavyAnomaly_SIRCA_Armor 0 1 1 # SSP-100M SIRCAA Armor
-XCreateItemInInventoryByID GunLavina_ST 0 1 1 # AS Lavina
-XCreateItemInInventoryByID GunLavina_MagIncreased  0 1 1 # 30x magazine for AS Lavina
-XCreateItemInInventoryByID GunRhino_HG 0 1 1 # Magnum revolver that uses 9x39 ammo
-XCreateItemInInventoryByID A939S 0 500 1 # 500x 9x39 ammo for AS Lavina and Rhino
-XCreateItemInInventoryByID DLC01_GunZulu_SG 0 1 1 # Maxed-out D-12 shotgun
-XCreateItemInInventoryByID A012D 0 250 1 # 250x 12x70mm buckshot shotgun ammo
-```
-
-Just the ammo, guns and parts (use `XCreateItemInInventoryByID ID 0 Quantity Durability` to add to inventory):
-
-```
-A939S GunGvintar_ST GunLavina_ST GunLavina_MagIncreased
-A012D GunRhino_HG DLC01_GunZulu_SG
-```
 
 </details>
 
