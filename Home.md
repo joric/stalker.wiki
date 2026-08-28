@@ -80,6 +80,18 @@ You can also get the base game configs (not DLC) from ZoneKit. You don't have to
 
 Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% converted. Note they pack all folders in single files now. It was 151k files in the main game now it's only 117.
 
+You don't have to use `bin2cfg.py` in your projects, use https://github.com/sdwvit/S2CfgToJSON. First `npm install s2cfgtojson`, then:
+
+```convert.mjs
+import { Struct } from 's2cfgtojson';
+import * as fs from 'fs';
+const config = new Struct();
+const name=String.raw`C:\Temp\Exports\Stalker2\Content\GameLite\GameData\AbilityPrototypes.cfg.bin`
+const parsed = Struct.fromBinary(fs.readFileSync(name));
+fs.writeFileSync('./out.json', JSON.stringify(parsed, null, 2)); // to JSON
+fs.writeFileSync('out.cfg', parsed.toString(parsed)); // to CFG
+```
+
 ## Tileset
 
 The PDA map is in `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`, it is a 65536х65536 virtual texture. UDIM stands for [U-Dimension](https://dev.epicgames.com/documentation/en-us/unreal-engine/streaming-virtual-texturing-in-unreal-engine) (it is a texture naming convention that enables multiple texture images to map to separate UV regions). It is not an asset FModel can process (see [#127](https://github.com/FabianFG/CUE4Parse/pull/127)), you need to extract raw bitmap data and convert it to typical container/format. You can use ZenTools to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. The virtual texture is simply a bunch of tiles (in a lossy 6:1 DXT1 compression format) stiched together (the raw data size of the compressed 3GB would be over 18 GB). I've made scripts that can export virtual textures from .ubulk in a custom number of chunks.
