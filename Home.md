@@ -17,7 +17,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * 2025-09-26 Updated to 1.6 (23 Sep 2025), 61297 markers.
 * 2025-07-04 Updated to 1.5 (25 Jun 2025), 61497 markers.
 * 2025-06-20 Updated to 1.4.2 (29 May 2025).
-* 2025-03-03 Version is 1.2.1. First commit.
+* 2025-03-03 Game version 1.2.1. First commit.
 
 You can see the most recent Steam updates here: https://steamdb.info/app/1643320/patchnotes/
 
