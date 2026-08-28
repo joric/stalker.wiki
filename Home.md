@@ -240,6 +240,9 @@ They are exported from Umap files (standard UE5 maps). Extracting items from uma
 You can export individual cells (`_Generated_` folder), but you need them all for the complete map anyway.
 You can find cell name by Blueprint UAID in `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.json`.
 
+**Upd.** DLC01 introduced new cells, located here: `Stalker2/Plugins/GameFeatures/S2_DLC1/Content/CB/_Stalker_2/maps/_Stalker2_WorldMap/`. Found them accidentally by linetracing `[Lua] [LineTraceMod] HitActor: Object /S2_DLC1/CB/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y-15_CBFF6856A6:WorldMap_WP:PersistentLevel:BP_CodeLock_C_UAID_C0EAC3615776AE8202_1917099958:SK_Mesh`. I could not find common registry so I just scan and export the entire directory using `MainGrid_*.umap` mask. Probably need to use some kind of registry asset for that, like `AssetRegistry.bin` or something, as there is no `WorldMap_WP.umap` there.
+
+
 Umap files contain important items such as `BP_DoorView`, `BP_CodeLock`, and `BP_Cardlock`. You need those to complete the map.
 I use Blueprint Guid as sid for Blueprint items (without dashes) if Guid exists, otherwise it falls back to Blueprint UAID.
 
