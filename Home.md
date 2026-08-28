@@ -48,7 +48,7 @@ Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mod
 Armor, ammo, guns and parts (use `XCreateItemInInventoryByID ID 0 Quantity Durability` to add to inventory):
 
 ```
-HeavyAnomaly_SIRCA_Armor
+HeavyAnomaly_SIRCA_Armor # SSP-100M Discovery SIRCAA Armor
 A939S GunRhino_HG GunGvintar_ST GunLavina_ST GunLavina_MagIncreased # 9.39 ammo, revolver, vintar, lavina, drum magazine
 A012D DLC01_GunZulu_SG GunD12_SG # buckshot, revolver, maxed out D12, base D12
 ```
