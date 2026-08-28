@@ -50,7 +50,7 @@ Armor, ammo, guns and parts (use `XCreateItemInInventoryByID ID 0 Quantity Durab
 ```
 HeavyAnomaly_SIRCA_Armor # SSP-100M Discovery SIRCAA Armor
 A939S GunRhino_HG GunGvintar_ST GunLavina_ST GunLavina_MagIncreased # 9.39 ammo, revolver, vintar, lavina, drum mag
-A012D DLC01_GunZulu_SG GunD12_SG # buckshot, maxed out D12, base D12
+A012D DLC01_GunZulu_SG GunD12_SG RU_ColimScope_1 # buckshot, maxed out D12, base D12, collimator sight
 ```
 
 More console commands and item names: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
