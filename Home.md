@@ -80,6 +80,9 @@ You can also get the base game configs (not DLC) from ZoneKit. You don't have to
 
 Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on float infinity in `QuestNodePrototypes.cfg.bin`). Now all data is 100% converted. Note they pack all folders in single files now. It was 151k files in the main game now it's only 117.
 
+<details>
+<summary>You can also use s2cfgtojson (click to expand)</summary><br>
+
 You don't have to use `bin2cfg.py` in your projects, use https://github.com/sdwvit/S2CfgToJSON. First `npm install s2cfgtojson`, then:
 
 ```convert.mjs
@@ -91,6 +94,8 @@ const parsed = Struct.fromBinary(fs.readFileSync(name));
 fs.writeFileSync('./out.json', JSON.stringify(parsed, null, 2)); // to JSON
 fs.writeFileSync('out.cfg', parsed.toString(parsed)); // to CFG
 ```
+
+</details>
 
 ## Tileset
 
