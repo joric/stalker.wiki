@@ -88,7 +88,7 @@ Since 2.0.3 I updated the bin2cfg script (fixed float literals and crash on floa
 import { Struct } from 's2cfgtojson';
 import * as fs from 'fs';
 const config = new Struct();
-const name=String.raw`C:\Temp\Exports\Stalker2\Content\GameLite\GameData\AbilityPrototypes.cfg.bin`
+const name = String.raw`C:\Temp\Exports\Stalker2\Content\GameLite\GameData\AbilityPrototypes.cfg.bin`
 const parsed = Struct.fromBinary(fs.readFileSync(name));
 fs.writeFileSync('./out.json', JSON.stringify(parsed, null, 2)); // to JSON
 fs.writeFileSync('out.cfg', parsed.toString(parsed)); // to CFG
