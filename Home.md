@@ -49,8 +49,8 @@ Armor, ammo, guns and parts (use `XCreateItemInInventoryByID ID 0 Quantity Durab
 
 ```
 HeavyAnomaly_SIRCA_Armor
-A939S GunGvintar_ST GunLavina_ST GunLavina_MagIncreased # 9.39 ammo, vintar, lavina, drum mag
-A012D GunRhino_HG DLC01_GunZulu_SG GunD12_SG # buckshot, revolver, maxed out D12, base D12
+A939S GunRhino_HG GunGvintar_ST GunLavina_ST GunLavina_MagIncreased # 9.39 ammo, revolver, vintar, lavina, drum magazine
+A012D DLC01_GunZulu_SG GunD12_SG # buckshot, revolver, maxed out D12, base D12
 ```
 
 More console commands and item names: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
