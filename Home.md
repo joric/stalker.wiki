@@ -477,6 +477,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
 * https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker
 * https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
+* https://github.com/maptalks/maptalks.js/issues/2916 Popup placement
 
 ### References
 
