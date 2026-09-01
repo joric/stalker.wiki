@@ -34,7 +34,7 @@ You can see the most recent Steam updates here: https://steamdb.info/app/1643320
 * You can also backlink with a search term, e.g. http://joric.github.io/stalker/#kora-1911
 
 <details>
-<summary>You may install Simple BP ModLoader to enable cheats (click to expand)</summary><br>
+<summary>Install Simple BP ModLoader to enable cheats (click to expand)</summary><br>
 
 Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console (Nov 2024 [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) crashes since 1.5 update). 
 
