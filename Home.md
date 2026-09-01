@@ -20,7 +20,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * 2025-06-20 Updated to 1.4.2 (29 May 2025).
 * 2025-03-03 Version 1.2.1 (14 Feb 2025), first commit.
 
-You can see the most recent Steam updates here: https://steamdb.info/app/1643320/patchnotes/
+You can track recent Steam updates here: https://steamdb.info/app/1643320/patchnotes/
 
 </details>
 
