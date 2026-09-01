@@ -31,7 +31,7 @@ Search anything in selected language, backlink to location and copy cheat comman
 * Use search box to find stuff (uses currently selected language).
 * Use chain icon to copy map address to clipboard to share backlinks.
 * Use crosshair icon in the item popup to copy item location for the teleport console command.
-* Click on quest tags to copy console command to run related quest.
+* Click on items or quest tags to copy console command to get the item or run related quest.
 * You can also backlink with a search term, e.g. http://joric.github.io/stalker/#kora-1911
 
 <details>
