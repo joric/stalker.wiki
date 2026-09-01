@@ -53,6 +53,7 @@ Items for getting cracked 2.0 edition (use `XCreateItemInInventoryByID ID 0 Quan
 HeavyAnomaly_SIRCA_Armor # SSP-100M Discovery SIRCAA Armor
 A939S GunRhino_HG GunGvintar_ST GunLavina_ST GunLavina_MagIncreased # 9.39 ammo, revolver, vintar, lavina, 30x mag
 A012D DLC01_GunZulu_SG GunD12_SG RU_ColimScope_1, GunD12_MagLarge # buckshot, maxed D12, D12, collimator, 20x drum
+AGA GunGauss_SP GunGauss_Scar_SP GunGauss_MagIncreased Gauss_Scope # gauss ammo, guns, gauss scope
 ```
 
 More console commands and item names:
