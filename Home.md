@@ -47,7 +47,7 @@ Use [Simple BP ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mod
 * Use `XAddMoneyToPlayer 1000000` to get money.
 * Use `slomo X` to speed up time (best!).
 
-Getting cracked 2.0 edition (use `XCreateItemInInventoryByID ID 0 Quantity Durability` to add to inventory):
+Items for getting cracked 2.0 edition (use `XCreateItemInInventoryByID ID 0 Quantity Durability` to add to inventory):
 
 ```
 HeavyAnomaly_SIRCA_Armor # SSP-100M Discovery SIRCAA Armor
