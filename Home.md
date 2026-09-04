@@ -471,6 +471,9 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 
 ### Maptalks Issues
 
+<details>
+<summary>Currently submitted maptalks issues (click to expand)</summary><br>
+
 * https://github.com/maptalks/maptalks.js/issues/2488 Markers depth
 * https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
 * https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups (closed)
@@ -478,6 +481,8 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker
 * https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
 * https://github.com/maptalks/maptalks.js/issues/2916 Popup drifting
+
+</details>
 
 ### References
 
