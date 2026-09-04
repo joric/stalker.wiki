@@ -466,7 +466,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 * https://map.stalker.wiki - a high-effort community map (I am not involved, I don't work for communities)
 * https://lootmap.gg/stalker-2/the-zone/ something new and interesting, updated to 2.0 [Reddit](https://www.reddit.com/r/stalker/comments/1vxqs1v/stalker_2_interactive_map_updated_for_patch_20/)
 * https://steamcommunity.com/sharedfiles/filedetails/?id=3790900903 Cartographic Atlas of the Zone by totktonada
-* https://www.reddit.com/r/stalker/comments/1ncs6nj/topographic_map_stalker_2_v04/ topographic map
+* https://www.reddit.com/r/stalker/comments/1ncs6nj/topographic_map_stalker_2_v04/ topographic
 * https://www.reddit.com/r/stalker/comments/1hjk56o/the_map_in_voronins_room_duty_base_shows_an_older/ diegetic
 
 ### Maptalks Issues
