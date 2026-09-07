@@ -115,10 +115,9 @@ There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github
 
 ## Heightmaps
 
-Thanks to @orisha77 for investigating this.
+Thanks to @orisha77 for investigating this, see https://github.com/joric/maps/issues/10 for details. Enable heightmaps in layers to check.
 
-* https://github.com/joric/maps/issues/10
-* https://orisha77.github.io/stalker2-topo/
+* https://orisha77.github.io/stalker2-topo/ online demo
 
 ## Localization
 
