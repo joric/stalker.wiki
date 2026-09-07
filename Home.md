@@ -115,9 +115,7 @@ There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github
 
 ## Heightmaps
 
-Thanks to @orisha77 for investigating this, see https://github.com/joric/maps/issues/10 for details. Enable heightmaps in layers to check.
-
-* https://orisha77.github.io/stalker2-topo/ online demo
+I was going to investigate it after subnautica request for heightmap but @orisha77 made all the job for me, see https://github.com/joric/maps/issues/10 for details. Enable heightmaps in layers to check. Online demo is here https://orisha77.github.io/stalker2-topo/
 
 ## Localization
 
