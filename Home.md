@@ -113,6 +113,13 @@ You don't need to re-export it (it's rarely updated), just know it's in a separa
 
 There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github.com/joric/stalker2_tileset/wiki#extras
 
+## Heightmaps
+
+Thanks to @orisha77 for investigating this.
+
+* https://github.com/joric/maps/issues/10
+* https://orisha77.github.io/stalker2-topo/
+
 ## Localization
 
 You will need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa. The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`, S2HOC can extract it for you and dump JSONs automatically, you just give it path to the game. I've made a script that exports localization to JSON files:
