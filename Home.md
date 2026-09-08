@@ -117,7 +117,7 @@ There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github
 
 Big thanks to @orisha77 who did all the job, both raster heightmap and vector outlines, see [#10](https://github.com/joric/maps/issues/10) for details. Enable relief and heightmaps in the bottom left layers menu to check it out. Online demo is here https://orisha77.github.io/stalker2-topo/ source code and an explanation here https://github.com/orisha77/stalker2-topo/
 
-It features outline files with every 10, 5, and 2 meters, I used the latter - 2 meters standard countours with 10m index contours. Index contour is a standard cartography term, not something specific to the project. On a topo map, contour lines are drawn at a regular interval (say every 10 m). Every Nth line is drawn thicker/bolder. The thin lines in between are just regular contours.
+It features outlines every 10, 5, and 2 meters, I used the latter - 2 meters resolution with 10m index contours. Index contour is a standard cartography term, not something specific to the project. On a topo map, contour lines are drawn at a regular interval (say every 10 m). Every Nth line is drawn thicker/bolder. The thin lines in between are just regular contours.
 
 ## Localization
 
