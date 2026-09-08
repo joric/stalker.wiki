@@ -120,7 +120,7 @@ Big thanks to @orisha77 who did all the job, both raster heightmap and vector ou
 * https://orisha77.github.io/stalker2-topo/ Online demo
 * https://github.com/orisha77/stalker2-topo/ Source code and readme
 
-It features sets with lines every 10, 5, and 2 meters, I used the latter, 2 meters grid with 10 meters index. Index contour is a standard cartography term, not something specific to the project. On a topo map, contour lines are drawn at a regular interval (say every 2 m). Every Nth line is drawn thicker/bolder. The thin lines in between are just regular contours.
+It features sets with lines every 10, 5, and 2 meters, I used the latter, 2 meters spacing with 10 meters index. Index contour is a standard cartography term, not something specific to the project. On a topo map, contour lines are drawn at a regular interval (say every 2 m). Every Nth line is drawn thicker/bolder. The thin lines in between are just regular contours.
 
 ## Localization
 
