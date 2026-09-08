@@ -115,7 +115,7 @@ There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github
 
 ## Heightmaps
 
-Big thanks to @orisha77 who did all the job, both raster heightmap and vector outlines, see [#10](https://github.com/joric/maps/issues/10) for details. Also see [Subnautica#heightmaps](https://github.com/joric/subnautica/wiki#heightmaps). Enable relief and heightmaps in the bottom left layers menu to check it out.
+Big thanks to @orisha77 who did all the job, both raster heightmap and vector outlines, see [#10](https://github.com/joric/maps/issues/10) for details. Also see [Subnautica#heightmaps](https://github.com/joric/subnautica/wiki#heightmaps). Enable relief and heightmaps in the layers menu to check it out.
 
 * https://orisha77.github.io/stalker2-topo/ Online demo
 * https://github.com/orisha77/stalker2-topo/ Source code and readme
