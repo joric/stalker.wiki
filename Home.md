@@ -9,8 +9,6 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 <details>
 <summary>The map was updated to game version 2.0.4 (click to expand)</summary><br>
 
-You can track Steam updates here: https://steamdb.info/app/1643320/patchnotes/
-
 * 2026-08-29 Updated to 2.0.4 (28 Aug 2026), 76575 markers. Added BP_Interactable items and DLC cells.
 * 2026-08-26 Updated to 2.0.3 (26 Aug 2026), 74247 markers. All data converted with bin2cfg.
 * 2026-08-24 Updated to 2.0.2 (23 Aug 2026), 74480 markers. Uses ZoneKit and DLC data.
@@ -21,6 +19,8 @@ You can track Steam updates here: https://steamdb.info/app/1643320/patchnotes/
 * 2025-07-04 Updated to 1.5 (25 Jun 2025), 61497 markers.
 * 2025-06-20 Updated to 1.4.2 (29 May 2025).
 * 2025-03-03 Version 1.2.1 (14 Feb 2025), first commit.
+
+Track Steam updates here: https://steamdb.info/app/1643320/patchnotes/
 
 </details>
 
