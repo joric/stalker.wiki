@@ -7,7 +7,7 @@ Welcome to the stalker wiki! Also see my [Supraworld](https://github.com/joric/s
 * Reddit post: https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 
 <details>
-<summary>The map updated to game version 2.0.6 (click to expand)</summary><br>
+<summary>The map is updated to game version 2.0.6 (click to expand)</summary><br>
 
 * 2026-09-19 Updated to 2.0.6 (18 Sep 2026), 76650 markers. Updated some localization texts.
 * 2026-09-11 Updated to 2.0.5 (10 Sep 2026), 76650 markers. Fixed binary format for bin2cfg.
