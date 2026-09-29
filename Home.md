@@ -217,7 +217,7 @@ Example:
   ]
 }
 ```
-Rank in `ItemGeneratorSettings` supposed to check for the player rank (which is NOT shown in the game). **Upd.** rank was added to pause screen in later updates. Game difficulty is given separately in the generator 'Diff' field, it does not affect the player rank. You can switch player rank with `XSwitchPlayerRank [Newbie|Experienced|Veteran|Master]` and separately set game difficulty in menu at any time.
+Rank in `ItemGeneratorSettings` supposed to check for the player rank (which is NOT shown in the game). Game difficulty is given separately in the generator 'Diff' field, it does not affect the player rank. You can switch player rank with `XSwitchPlayerRank [Newbie|Experienced|Veteran|Master]` and separately set game difficulty in menu at any time.
 
 #### Upgrades
 
