@@ -112,8 +112,14 @@ The PDA map is in `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/
 
 You don't need to re-export it (it's rarely updated), just know it's in a separate repository that's used as a file server.
 
-**Upd.** 2026-10-02 there's an interesting Cost of Hope map by @YALOKGAR1 that removes fog. Looks like an overhead grab from zonekit maybe
-https://www.nexusmods.com/stalker2heartofchornobyl/mods/2906 there's an underground map also https://www.nexusmods.com/stalker2heartofchornobyl/mods/2904 (both maps are only 16k)
+**Upd.** 2026-10-02 there's an interesting Cost of Hope map by @YALOKGAR1 that removes fog. Looks like an overhead grab from zonekit maybe.
+
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/2906 no fog map
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/2904 underground maps
+
+The maps are called T_DLCWorldMap_UDIM, T_ZU_UndergroundMapDLC_UDIM and T_ZU_UndergroundMap_UDIM, you can extract them with FModel to png files after adding mods to the game. All maps are 16k.
+
+
 
 ### Tileset Extras
 
