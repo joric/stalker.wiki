@@ -121,6 +121,10 @@ The maps are called T_DLCWorldMap_UDIM, T_ZU_UndergroundMapDLC_UDIM and T_ZU_Und
 
 * https://joric.github.io/stalker2_extras/ 
 
+There's also vector-based topographic map by @commandoby in steam workshop (already added to sets):
+
+* https://steamcommunity.com/sharedfiles/filedetails/?id=3564815639
+
 ### Tileset Extras
 
 There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github.com/joric/stalker2_tileset/wiki#extras
