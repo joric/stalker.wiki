@@ -112,6 +112,12 @@ The PDA map is in `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/
 
 You don't need to re-export it (it's rarely updated), just know it's in a separate repository that's used as a file server.
 
+### Tileset Extras
+
+There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github.com/joric/stalker2_tileset/wiki#extras
+
+### Community Sets
+
 **Upd.** 2026-10-02 there's an interesting Cost of Hope map by @YALOKGAR1 that removes fog. Looks like an overhead grab from an injected tool (author says he doesn't use zonekit).
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/2906 Zone Open Map (no fog)
@@ -121,13 +127,9 @@ The maps are called T_DLCWorldMap_UDIM, T_ZU_UndergroundMapDLC_UDIM and T_ZU_Und
 
 * https://joric.github.io/stalker2_extras/ 
 
-There's also vector-based topographic map by @commandoby in steam workshop (already added to sets):
+There's also vector-based topographic map by @commandoby in steam workshop (already added to extras):
 
 * https://steamcommunity.com/sharedfiles/filedetails/?id=3564815639
-
-### Tileset Extras
-
-There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 ## Heightmaps
 
