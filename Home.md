@@ -116,8 +116,6 @@ You don't need to re-export it (it's rarely updated), just know it's in a separa
 
 There are user maps (e.g. Stalker 1 overimposing Stalker 2), see: https://github.com/joric/stalker2_tileset/wiki#extras
 
-### Community Sets
-
 **Upd.** 2026-10-02 there's an interesting Cost of Hope map by @YALOKGAR1 that removes fog. Looks like an overhead grab from an injected tool (author says he doesn't use zonekit).
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/2906 Zone Open Map (no fog)
